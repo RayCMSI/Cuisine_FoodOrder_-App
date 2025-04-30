@@ -8,20 +8,14 @@
 import SwiftUI
 
 struct ContentView: View {
-    var categories = ["American", "Italian", "Mexican", "Japanese", "Korean", "Mediteranean"]
-    @State private var selectedCategory: String? = nil
+   
     var body: some View {
-        NavigationStack{
-            ForEach(categories, id: \.self) { category in
-                NavigationLink{
-                    CuisineFoodView(category: category)
-                } label: {
-                    CategoryRow(category: category)
-                    
-                }
-                
-            }
-        }
+        
+        let previewViewModel = AppViewModel()
+
+            return LoginPage()
+                .environmentObject(previewViewModel)
+
     }
 }
 
@@ -32,5 +26,6 @@ struct ContentView: View {
 // Start Order
 // - What is Around me whatever is closest - search by location
 // - I know what kind of food - search by cuisine
-// - I know exactly what meal I want - 
+// - I know exactly what meal I want -
+
 
