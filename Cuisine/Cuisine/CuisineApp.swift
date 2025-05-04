@@ -10,7 +10,6 @@ import Firebase
 
 @main
 struct CuisineApp: App {
-    
     @UIApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
     
     var body: some Scene {

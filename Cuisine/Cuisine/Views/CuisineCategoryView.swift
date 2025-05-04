@@ -11,10 +11,12 @@ struct ContentView: View {
    
     var body: some View {
         
+        
         let previewViewModel = AppViewModel()
 
             return LoginPage()
                 .environmentObject(previewViewModel)
+        
 
     }
 }

@@ -9,6 +9,8 @@ import SwiftUI
 
 struct HomePage: View {
     var categories = ["American", "Italian", "Mexican", "Japanese", "Korean", "Mediteranean"]
+    @StateObject var viewModel = AppViewModel()
+    
     @State private var selectedCategory: String? = nil
     var body: some View {
         
@@ -23,6 +25,7 @@ struct HomePage: View {
                 
             }
         }
+        
     }
 }
 
