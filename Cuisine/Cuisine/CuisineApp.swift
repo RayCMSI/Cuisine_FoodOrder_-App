@@ -15,8 +15,10 @@ struct CuisineApp: App {
     var body: some Scene {
         WindowGroup {
             let viewModel = AppViewModel()
+            let categories = Categories()
             ContentView()
                 .environmentObject(viewModel)
+                .environmentObject(categories)
         }
     }
 }

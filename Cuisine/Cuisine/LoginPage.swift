@@ -104,12 +104,18 @@ struct SignInView: View {
         VStack {
             Text("Welcome to Cuisine")
                 .font(.largeTitle)
+                .transaction{ transaction in
+                    transaction.animation = nil
+                }
                 .padding(.bottom, 40)
             
             VStack(spacing: 16) {
                 TextField("Email Address", text: $email)
                     .autocorrectionDisabled(true)
                     .textInputAutocapitalization(.none)
+                    .transaction{ transaction in
+                        transaction.animation = nil
+                    }
                     .padding()
                     .background(Color(.secondarySystemBackground))
                     .cornerRadius(8)
@@ -117,6 +123,9 @@ struct SignInView: View {
                 SecureField("Password", text: $password)
                     .autocorrectionDisabled(true)
                     .textInputAutocapitalization(.none)
+                    .transaction{ transaction in
+                        transaction.animation = nil
+                    }
                     .padding()
                     .background(Color(.secondarySystemBackground))
                     .cornerRadius(8)
@@ -143,11 +152,18 @@ struct SignInView: View {
                     .foregroundColor(.white)
                     .background(Color.green)
                     .cornerRadius(8)
+                    .transaction{ transaction in
+                        transaction.animation = nil
+                    }
                 }
                
                 NavigationLink("Don't have an account? Sign Up!", destination: SignUpView())
+                    .transaction{ transaction in
+                        transaction.animation = nil
+                    }
                     .padding(.top, 16)
                 RotatingAnimation()
+                  
             }
             .padding(.horizontal, 24)
             

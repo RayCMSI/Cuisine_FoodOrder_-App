@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		EA7FAC462DC81FBA00C6BFF5 /* DishView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA7FAC452DC81FBA00C6BFF5 /* DishView.swift */; };
 		EA83CF542DC1C95600C24467 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = EA83CF532DC1C95600C24467 /* GoogleService-Info.plist */; };
 		EA83CF572DC1C9F200C24467 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = EA83CF562DC1C9F200C24467 /* FirebaseAuth */; };
 		EA83CF592DC1C9F200C24467 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = EA83CF582DC1C9F200C24467 /* FirebaseFirestore */; };
@@ -16,6 +17,7 @@
 
 /* Begin PBXFileReference section */
 		DB0D70092DBADCC100EB9945 /* Cuisine.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Cuisine.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA7FAC452DC81FBA00C6BFF5 /* DishView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DishView.swift; sourceTree = "<group>"; };
 		EA83CF532DC1C95600C24467 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -45,6 +47,7 @@
 		DB0D70002DBADCC100EB9945 = {
 			isa = PBXGroup;
 			children = (
+				EA7FAC452DC81FBA00C6BFF5 /* DishView.swift */,
 				EA83CF532DC1C95600C24467 /* GoogleService-Info.plist */,
 				DB0D700B2DBADCC100EB9945 /* Cuisine */,
 				DB0D700A2DBADCC100EB9945 /* Products */,
@@ -142,6 +145,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EA7FAC462DC81FBA00C6BFF5 /* DishView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

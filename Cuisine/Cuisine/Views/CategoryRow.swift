@@ -10,7 +10,10 @@ import SwiftUI
 struct CategoryRow: View {
     var category: String
     var body: some View {
-        Text(category).font(.headline)
+        HStack{
+            Text(category).font(.headline)
+        }
+        .frame(maxWidth: 200, maxHeight: 50)
     }
 }
 
