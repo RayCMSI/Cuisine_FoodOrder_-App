@@ -156,24 +156,19 @@ struct SignInView: View {
                         transaction.animation = nil
                     }
                 }
-               
                 NavigationLink("Don't have an account? Sign Up!", destination: SignUpView())
                     .transaction{ transaction in
                         transaction.animation = nil
                     }
                     .padding(.top, 16)
                 RotatingAnimation()
-                  
             }
-            .padding(.horizontal, 24)
             
             Spacer()
         }
         .navigationTitle("Sign In")
-      
     }
 }
-
 
 
 struct SignUpView: View {
