@@ -14,7 +14,7 @@ struct DishRow: View {
             Text("\(dish.title)")
             Spacer()
             AsyncImage(url: URL(string: "\(dish.thumbnail ?? "no image")")) { image in
-                            image.resizable().scaledToFit().frame(width: 50.0, height: 50.0).clipShape(Circle())
+                            image.resizable().frame(width: 50.0, height: 50.0).clipShape(Circle())
                         } placeholder: {
                             ProgressView() // Show a loading indicator
                         }

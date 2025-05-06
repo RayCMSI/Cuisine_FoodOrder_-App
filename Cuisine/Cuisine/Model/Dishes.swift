@@ -32,25 +32,41 @@ struct Dish: Codable, Identifiable, Hashable{
 }
 
 
+// ======================================================
+
+struct DishInfo: Hashable, Codable, Identifiable {
+    var id: Int // use id to search for ingredients
+    var title: String
+    var image: String
+    var imageType: String
+    
+    private enum CodingKeys: String, CodingKey {
+        case id
+        case title
+        case image
+        case imageType
+    }
+    
+}
+
+struct DishInfoResult: Codable {
+    let results: [DishInfo]
+}
+
+//======================================================
 
 struct Ingredients: Hashable, Codable, Identifiable {
     var id: UUID = UUID()
     var image: String
     var name: String
+    
+    private enum CodingKeys: String, CodingKey {
+        case image
+        case name
+    }
 }
 // https://api.spoonacular.com/recipes/{id}/ingredientWidget.json
 
-struct DishIngredients: Hashable, Codable, Identifiable {
-    var id: UUID = UUID()
+struct DishIngredients: Hashable, Codable {
     var ingredients: [Ingredients]
-}
-struct DishInfo: Hashable, Codable, Identifiable {
-    var id: String // use id to search for ingredients
-    var title: String
-    var image: String
-    
-}
-
-struct MenuItem: Hashable, Codable {
-    var menuItems: [DishInfo]
 }
