@@ -6,8 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		EA7FAC462DC81FBA00C6BFF5 /* DishView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA7FAC452DC81FBA00C6BFF5 /* DishView.swift */; };
+		EA83CF542DC1C95600C24467 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = EA83CF532DC1C95600C24467 /* GoogleService-Info.plist */; };
+		EA83CF572DC1C9F200C24467 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = EA83CF562DC1C9F200C24467 /* FirebaseAuth */; };
+		EA83CF592DC1C9F200C24467 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = EA83CF582DC1C9F200C24467 /* FirebaseFirestore */; };
+		EA83CF5C2DC1CA6300C24467 /* FirebaseAuthUI in Frameworks */ = {isa = PBXBuildFile; productRef = EA83CF5B2DC1CA6300C24467 /* FirebaseAuthUI */; };
+		EA83CF5E2DC1CA6300C24467 /* FirebaseEmailAuthUI in Frameworks */ = {isa = PBXBuildFile; productRef = EA83CF5D2DC1CA6300C24467 /* FirebaseEmailAuthUI */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		DB0D70092DBADCC100EB9945 /* Cuisine.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Cuisine.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA7FAC452DC81FBA00C6BFF5 /* DishView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DishView.swift; sourceTree = "<group>"; };
+		EA83CF532DC1C95600C24467 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +34,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EA83CF5E2DC1CA6300C24467 /* FirebaseEmailAuthUI in Frameworks */,
+				EA83CF572DC1C9F200C24467 /* FirebaseAuth in Frameworks */,
+				EA83CF5C2DC1CA6300C24467 /* FirebaseAuthUI in Frameworks */,
+				EA83CF592DC1C9F200C24467 /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,6 +47,8 @@
 		DB0D70002DBADCC100EB9945 = {
 			isa = PBXGroup;
 			children = (
+				EA7FAC452DC81FBA00C6BFF5 /* DishView.swift */,
+				EA83CF532DC1C95600C24467 /* GoogleService-Info.plist */,
 				DB0D700B2DBADCC100EB9945 /* Cuisine */,
 				DB0D700A2DBADCC100EB9945 /* Products */,
 			);
@@ -65,6 +82,10 @@
 			);
 			name = Cuisine;
 			packageProductDependencies = (
+				EA83CF562DC1C9F200C24467 /* FirebaseAuth */,
+				EA83CF582DC1C9F200C24467 /* FirebaseFirestore */,
+				EA83CF5B2DC1CA6300C24467 /* FirebaseAuthUI */,
+				EA83CF5D2DC1CA6300C24467 /* FirebaseEmailAuthUI */,
 			);
 			productName = Cuisine;
 			productReference = DB0D70092DBADCC100EB9945 /* Cuisine.app */;
@@ -94,6 +115,10 @@
 			);
 			mainGroup = DB0D70002DBADCC100EB9945;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				EA83CF552DC1C9F200C24467 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				EA83CF5A2DC1CA6300C24467 /* XCRemoteSwiftPackageReference "FirebaseUI-iOS" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = DB0D700A2DBADCC100EB9945 /* Products */;
 			projectDirPath = "";
@@ -109,6 +134,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EA83CF542DC1C95600C24467 /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +145,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EA7FAC462DC81FBA00C6BFF5 /* DishView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -178,7 +205,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -236,7 +263,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -268,6 +295,8 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = christian.Cuisine;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -281,7 +310,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 2HY9V9U9PP;
+				DEVELOPMENT_TEAM = 4NSXCM83L2;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -294,8 +323,10 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = christian.Cuisine;
+				PRODUCT_BUNDLE_IDENTIFIER = ChristianRayPro.Cuisine;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -324,6 +355,48 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		EA83CF552DC1C9F200C24467 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.21.0;
+			};
+		};
+		EA83CF5A2DC1CA6300C24467 /* XCRemoteSwiftPackageReference "FirebaseUI-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/FirebaseUI-iOS.git";
+			requirement = {
+				kind = exactVersion;
+				version = 13.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		EA83CF562DC1C9F200C24467 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA83CF552DC1C9F200C24467 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		EA83CF582DC1C9F200C24467 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA83CF552DC1C9F200C24467 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		EA83CF5B2DC1CA6300C24467 /* FirebaseAuthUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA83CF5A2DC1CA6300C24467 /* XCRemoteSwiftPackageReference "FirebaseUI-iOS" */;
+			productName = FirebaseAuthUI;
+		};
+		EA83CF5D2DC1CA6300C24467 /* FirebaseEmailAuthUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA83CF5A2DC1CA6300C24467 /* XCRemoteSwiftPackageReference "FirebaseUI-iOS" */;
+			productName = FirebaseEmailAuthUI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = DB0D70012DBADCC100EB9945 /* Project object */;
 }

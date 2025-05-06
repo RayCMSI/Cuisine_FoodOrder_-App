@@ -7,30 +7,37 @@
 
 import SwiftUI
 
-struct ContentView: View {
-    var categories = ["American", "Italian", "Mexican", "Japanese", "Korean", "Mediteranean"]
+struct CuisineCategoryView: View {
+   
+    @StateObject var viewModel = AppViewModel()
+    @EnvironmentObject var categories: Categories
     @State private var selectedCategory: String? = nil
     var body: some View {
-        NavigationStack{
-            ForEach(categories, id: \.self) { category in
-                NavigationLink{
-                    CuisineFoodView(category: category)
-                } label: {
-                    CategoryRow(category: category)
-                    
-                }
-                
-            }
-        }
+        
+        List {
+                   NavigationSplitView{
+                       
+                       ForEach(categories.categories, id: \.self) { category in
+                           NavigationLink{
+                               CuisineFoodView(category: category)
+                           } label: {
+                               CategoryRow(category: category)
+                               
+                           }
+                           
+                       }
+                   } detail: {
+                       Text("Select a Category")
+                   }
+               }
+               .navigationTitle("Cuisine")
+        
     }
 }
 
 #Preview {
     ContentView()
+        .environmentObject(Categories())
 }
 
-// Start Order
-// - What is Around me whatever is closest - search by location
-// - I know what kind of food - search by cuisine
-// - I know exactly what meal I want - 
 
