@@ -17,7 +17,7 @@ enum DishSearchAPIError: Error {
 }
 
 func searchDish(term: String) async throws -> DishesResult  {
-    let defaultResponse = DishesResult(answer_box: DishesResponse(expanded_list: []))
+    let defaultResponse = DishesResult(answer_box: DishesResponse(type: "organic_result", expanded_list: []))
     let apiKey = "1403269c0ae70ec0b00623f74f7f2a19f334c81e6e970f535bb3ddd6d2ce182b"
     let encodedTerm = term.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? term
     let urlString = "https://serpapi.com/search.json?engine=google&q=list+of+popular+\(encodedTerm)+dishes&api_key=\(apiKey)"

@@ -10,25 +10,28 @@ import SwiftUI
 // "Popular \(*Cuisine Here*) Dishes call to Serp API
 // https://serpapi.com/search.json?engine=google&api_key=1403269c0ae70ec0b00623f74f7f2a19f334c81e6e970f535bb3ddd6d2ce182b&q=popular%\(cuisine)%dishes
 
-
-
-struct DishesResult: Hashable, Codable{
-    var answer_box: DishesResponse = DishesResponse()
+struct DishesResult: Codable {
+    let answer_box: DishesResponse
 
 }
 
-struct DishesResponse: Hashable, Codable {
-    var expanded_list: [Dish] = []
-    
+struct DishesResponse: Codable {
+    let type: String
+    let expanded_list: [Dish]
 }
 
-struct Dish: Hashable, Codable, Identifiable {
+struct Dish: Codable, Identifiable, Hashable{
     var id: UUID = UUID()
     var title: String
-    // use thumbnail to call to spoonacular https://api.spoonacular.com/food/menuItems/search?query=burger&number=2
-    var thumbnail: String
+    var thumbnail: String?
     
+    private enum CodingKeys: String, CodingKey {
+        case title
+        case thumbnail
+    }
 }
+
+
 
 struct Ingredients: Hashable, Codable, Identifiable {
     var id: UUID = UUID()

@@ -22,7 +22,8 @@ struct CuisineFoodView: View {
                         DishRow(dish: dish)
                     }
                 }
-            }.task{
+            }
+            .task{
                 await loadData()
             }
             .navigationTitle("\(category) Dishes")
@@ -39,6 +40,8 @@ struct CuisineFoodView: View {
         do {
             let searchPage = try await searchCategory(term: category)
             dishes = searchPage.answer_box.expanded_list
+            print("####API CALL SUCCESSFUL")
+            print(dishes)
         } catch {
             errorOccurred = true
             
@@ -53,6 +56,6 @@ struct CuisineFoodView: View {
 
 
 #Preview {
-    CuisineFoodView(category: "Mexican", dishes: [Dish(title: "Enchiladas", thumbnail: "https://serpapi.com/searches/6817db11cf887085419b37ac/images/073a53a1e4be28b1a1261dc8c8cbc420eb5baa6df82b7f5a845b68cdefbe70b67be016a5772f3402.jpeg"
+    CuisineFoodView(category: "Indian", dishes: [Dish(title: "Enchiladas", thumbnail: "https://serpapi.com/searches/6817db11cf887085419b37ac/images/073a53a1e4be28b1a1261dc8c8cbc420eb5baa6df82b7f5a845b68cdefbe70b67be016a5772f3402.jpeg"
 )])
 }

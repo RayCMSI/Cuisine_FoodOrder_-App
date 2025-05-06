@@ -36,7 +36,7 @@ struct CuisineCategoryView: View {
 }
 
 #Preview {
-    ContentView()
+    CuisineCategoryView()
         .environmentObject(Categories())
 }
 
