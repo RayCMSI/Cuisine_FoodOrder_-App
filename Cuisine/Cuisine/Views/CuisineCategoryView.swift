@@ -14,23 +14,21 @@ struct CuisineCategoryView: View {
     @State private var selectedCategory: String? = nil
     var body: some View {
         
-        List {
-                   NavigationSplitView{
+        NavigationStack {
+            List {
+               ForEach(categories.categories, id: \.self) { category in
+                   NavigationLink{
+                       CuisineFoodView(category: category)
+                   } label: {
+                       CategoryRow(category: category)
                        
-                       ForEach(categories.categories, id: \.self) { category in
-                           NavigationLink{
-                               CuisineFoodView(category: category)
-                           } label: {
-                               CategoryRow(category: category)
-                               
-                           }
-                           
-                       }
-                   } detail: {
-                       Text("Select a Category")
                    }
+                   
                }
-               .navigationTitle("Cuisine")
+            }
+            .navigationTitle("Cuisine")
+            
+        }
         
     }
 }

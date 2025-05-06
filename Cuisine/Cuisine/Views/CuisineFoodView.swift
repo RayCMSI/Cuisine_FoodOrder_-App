@@ -22,7 +22,7 @@ struct CuisineFoodView: View {
                         DishRow(dish: dish)
                     }
                 }
-            }
+}                                           
             .task{
                 await loadData()
             }
