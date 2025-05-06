@@ -113,22 +113,22 @@ struct SignInView: View {
                 TextField("Email Address", text: $email)
                     .autocorrectionDisabled(true)
                     .textInputAutocapitalization(.none)
-                    .transaction{ transaction in
-                        transaction.animation = nil
-                    }
                     .padding()
                     .background(Color(.secondarySystemBackground))
                     .cornerRadius(8)
+                    .transaction{ transaction in
+                        transaction.animation = nil
+                    }
                 
                 SecureField("Password", text: $password)
                     .autocorrectionDisabled(true)
                     .textInputAutocapitalization(.none)
-                    .transaction{ transaction in
-                        transaction.animation = nil
-                    }
                     .padding()
                     .background(Color(.secondarySystemBackground))
                     .cornerRadius(8)
+                    .transaction{ transaction in
+                        transaction.animation = nil
+                    }
                 
                 if let errorMessage = viewModel.errorMessage {
                     Text(errorMessage)
@@ -148,7 +148,7 @@ struct SignInView: View {
                             isLoading = false
                         }
                     }
-                    .frame(maxWidth: .infinity, minHeight: 50)
+                    .frame(maxWidth: 300, minHeight: 50)
                     .foregroundColor(.white)
                     .background(Color.green)
                     .cornerRadius(8)
@@ -160,7 +160,7 @@ struct SignInView: View {
                     .transaction{ transaction in
                         transaction.animation = nil
                     }
-                    .padding(.top, 16)
+                    .padding(.horizontal, 16)
                 RotatingAnimation()
             }
             
