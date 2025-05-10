@@ -1,6 +1,7 @@
 {
   "images" : [
     {
+      "filename" : "Cuisine App Icon.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"

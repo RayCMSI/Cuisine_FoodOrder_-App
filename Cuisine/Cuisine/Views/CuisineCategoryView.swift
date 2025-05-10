@@ -14,29 +14,35 @@ struct CuisineCategoryView: View {
     @State private var selectedCategory: String? = nil
     var body: some View {
         
-        List {
-                   NavigationSplitView{
+        NavigationStack {
+            List {
+                ForEach(categories.categories, id: \.self) { category in
+                   NavigationLink{
+                       CuisineFoodView(category: category)
+                   } label: {
+                       CategoryRow(category: category)
                        
-                       ForEach(categories.categories, id: \.self) { category in
-                           NavigationLink{
-                               CuisineFoodView(category: category)
-                           } label: {
-                               CategoryRow(category: category)
-                               
-                           }
-                           
-                       }
-                   } detail: {
-                       Text("Select a Category")
                    }
+                   
                }
-               .navigationTitle("Cuisine")
+            }
+            Spacer()
+            .toolbar{
+                ToolbarItem(placement: .principal){
+                    Image("AppLogo")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(height: 32)
+                }
+            }
+            
+        }
         
     }
 }
 
 #Preview {
-    ContentView()
+    CuisineCategoryView()
         .environmentObject(Categories())
 }
 
