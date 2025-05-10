@@ -13,7 +13,7 @@ struct CategoryRow: View {
         HStack{
             Text(category).font(.headline)
         }
-        .frame(maxWidth: 200, maxHeight: 50)
+        .frame(width: 200, height: 50)
     }
 }
 

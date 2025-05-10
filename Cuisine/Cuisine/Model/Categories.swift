@@ -10,6 +10,7 @@ import SwiftUI
 
 
 class Categories: ObservableObject {
-    @Published var categories: [String] = ["American", "Indian", "Mexican", "Korean", "Japanese", "Chinese", "Greek"]
+    @Published var categories: [String] = [" American", "Indian", "Mexican", "Korean", "Japanese", "Chinese", "Greek", "Thai", "Italian", "Middle Eastern"]
+    
     
 }

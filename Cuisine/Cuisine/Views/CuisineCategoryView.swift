@@ -16,7 +16,7 @@ struct CuisineCategoryView: View {
         
         NavigationStack {
             List {
-               ForEach(categories.categories, id: \.self) { category in
+                ForEach(categories.categories, id: \.self) { category in
                    NavigationLink{
                        CuisineFoodView(category: category)
                    } label: {
@@ -26,7 +26,15 @@ struct CuisineCategoryView: View {
                    
                }
             }
-            .navigationTitle("Cuisine")
+            Spacer()
+            .toolbar{
+                ToolbarItem(placement: .principal){
+                    Image("AppLogo")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(height: 32)
+                }
+            }
             
         }
         

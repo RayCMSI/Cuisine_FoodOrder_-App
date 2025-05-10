@@ -8,6 +8,8 @@
 import SwiftUI
 
 struct ContentView: View {
+    @StateObject private var categories = Categories()
+
    
     var body: some View {
         
